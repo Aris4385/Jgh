@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journée Internationale de la Femme 2026 - Togo</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Marcellus&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  
+  <!-- Styles CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Élément de curseur lumineux -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  
+  <!-- Canvas pour les pétales -->
+  <canvas id="petalCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="mainNav">
+    <div class="nav-logo">✿ JIF 2026</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#facts">Son Impact</a></li>
+      <li><a href="#strength">Sa Force</a></li>
+      <li><a href="#milestones">Étapes</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECTION HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-date">8 Mars 2026 · Journée Internationale de la Femme</div>
+    <div class="hero-flower">✿</div>
+    <h1 class="hero-title">
+      Bonne <em>Fête</em> de la<br>
+      <span class="gold">Femme</span>
+    </h1>
+    <p class="hero-subtitle">
+      Célébrons la grâce, la résilience et la puissance silencieuse qui façonnent notre monde — aujourd'hui et chaque jour.
+    </p>
+    <div class="hero-dedication">
+      <p>
+        À chaque magnifique <span class="highlight">Mère</span> qui porte le monde sur ses épaules,<br>
+        à chaque <span class="highlight">Sœur</span> qui se tient à nos côtés avec un amour inébranlable,<br>
+        à chaque <span class="highlight">Épouse</span> qui bâtit un foyer avec son cœur,<br>
+        à chaque <span class="highlight">Fille</span> qui porte l'espoir de demain,<br>
+        à chaque <span class="highlight">Amie</span> qui illumine les jours sombres,<br>
+        et à chaque <span class="highlight">Femme Togolaise</span> qui, chaque jour, construit notre nation —<br>
+        <em style="color:var(--gold-light);">ceci est pour vous.</em>
+      </p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Découvrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- DIVISEUR 1 -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-icon">❋</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- SECTION FAITS -->
+  <section class="facts-section" id="facts">
+    <div class="reveal">
+      <div class="section-label">Les Chiffres Parlent</div>
+      <h2 class="section-title">Là où les <em>Femmes</em> Mènent,<br>le <em>Togo</em> Prospère</h2>
+    </div>
+
+    <div class="facts-grid">
+      <div class="fact-card" data-delay="0">
+        <div class="fact-number">01</div>
+        <div class="fact-stat">Piliers de l'Économie</div>
+        <p class="fact-text">Les femmes représentent plus de 60% de la main-d'œuvre agricole au Togo. Elles sont les gardiennes des champs, cultivant le maïs, le mil, le sorgho et l'igname qui nourrissent les familles et alimentent les marchés.</p>
+        <div class="fact-icon">🌾</div>
+      </div>
+
+      <div class="fact-card" data-delay="100">
+        <div class="fact-number">02</div>
+        <div class="fact-stat">Nana Benz - Légendes du Togo</div>
+        <p class="fact-text">Dans les années 1960-70, les Nana Benz, ces femmes d'affaires togolaises, ont révolutionné le commerce du pagne en Afrique de l'Ouest. Leur richesse et leur influence étaient telles qu'elles pouvaient faire tomber des gouvernements.</p>
+        <div class="fact-icon">👑</div>
+      </div>
+
+      <div class="fact-card" data-delay="200">
+        <div class="fact-number">03</div>
+        <div class="fact-stat">Cœurs de la Santé</div>
+        <p class="fact-text">Les sages-femmes et infirmières togolaises parcourent des kilomètres pour apporter des soins vitaux dans les villages les plus reculés. Leur dévouement sauve des vies chaque jour, souvent avec des moyens limités.</p>
+        <div class="fact-icon">🩺</div>
+      </div>
+
+      <div class="fact-card" data-delay="300">
+        <div class="fact-number">04</div>
+        <div class="fact-stat">Héroïnes de l'Éducation</div>
+        <p class="fact-text">Les enseignantes togolaises façonnent l'avenir du pays, transmettant le savoir dans les salles de classe surpeuplées, souvent sans ressources suffisantes, mais avec un dévouement inébranlable.</p>
+        <div class="fact-icon">📚</div>
+      </div>
+
+      <div class="fact-card" data-delay="400">
+        <div class="fact-number">05</div>
+        <div class="fact-stat">Artisanes de la Paix</div>
+        <p class="fact-text">Dans les communautés togolaises, ce sont les femmes qui tissent le lien social. Elles désamorcent les conflits, unissent les familles et préservent l'harmonie — un rôle essentiel trop souvent invisible.</p>
+        <div class="fact-icon">🕊</div>
+      </div>
+
+      <div class="fact-card" data-delay="500">
+        <div class="fact-number">06</div>
+        <div class="fact-stat">Porteuses de Traditions</div>
+        <p class="fact-text">Des danses traditionnelles aux techniques de teinture, les femmes togolaises sont les gardiennes d'un patrimoine culturel riche. Elles transmettent l'histoire, l'art et l'identité du Togo de génération en génération.</p>
+        <div class="fact-icon">🥁</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTERS -->
+  <section class="counter-section">
+    <div class="counter-grid">
+      <div class="counter-item">
+        <div class="counter-value" data-target="60">0%</div>
+        <div class="counter-label">Main-d'œuvre<br>Agricole</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-value" data-target="80">0%</div>
+        <div class="counter-label">Commerce informel<br>géré par des femmes</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-value" data-target="45">0%</div>
+        <div class="counter-label">Sièges au Parlement<br>(Objectif 2026)</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-value" data-target="52">0%</div>
+        <div class="counter-label">Population<br>Féminine</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVISEUR 2 -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-icon">✦</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- SECTION FORCE -->
+  <section class="strength-section" id="strength">
+    <div class="strength-inner">
+      <div class="reveal">
+        <div class="section-label" style="justify-content:center;">Redéfinir la Puissance</div>
+        <h2 class="section-title" style="text-align:center;">Le <em>Mythe</em> du<br>"Sexe Faible"</h2>
+      </div>
+
+      <div class="strength-quote reveal">
+        Il existe un préjugé profondément enraciné — un récit qui mesure la <em>force</em> uniquement en termes de masse musculaire, puis déclare l'homme supérieur. Mais la force n'a jamais été une question de poids soulevé. <span class="gold">La vraie force, c'est le pouvoir de donner la vie.</span>
+      </div>
+
+      <div class="strength-blocks">
+        <div class="strength-block">
+          <h3>L'Acte de Force Ultime</h3>
+          <p>Une femme porte un autre être humain en elle pendant neuf mois. Elle endure une douleur que la science médicale compare à la fracture simultanée de vingt os — et elle le fait volontairement, par amour. Elle risque sa vie pour donner la vie. Aucun exploit physique dans l'histoire humaine n'égale le pouvoir brut de l'enfantement. Ce n'est pas une métaphore poétique — c'est un fait biologique.</p>
+        </div>
+
+        <div class="strength-block">
+          <h3>Au-Delà du Physique</h3>
+          <p>Les femmes vivent plus longtemps que les hommes dans pratiquement tous les pays du monde, y compris au Togo. Elles ont un système immunitaire plus fort, une tolérance à la douleur supérieure et une endurance remarquable. Les femmes togolaises qui marchent des kilomètres chaque jour pour aller chercher l'eau, cultiver les champs et s'occuper de leur famille — voilà la vraie force.</p>
+        </div>
+
+        <div class="strength-block">
+          <h3>La Maman Togolaise</h3>
+          <p>Qui n'a pas vu une maman togolaise au marché, portant son bébé dans le dos, un plateau sur la tête, vendant ses marchandises tout en négociant avec le sourire ? Cette femme-là porte sa famille, son foyer, son économie. Elle se lève avant le soleil et se couche bien après. C'est cela, la force togolaise — la force des femmes.</p>
+        </div>
+
+        <div class="strength-block">
+          <h3>Résilience Quotidienne</h3>
+          <p>La femme togolaise fait face au manque d'infrastructures, aux inégalités d'accès, aux préjugés persistants. Pourtant, elle avance. Elle entreprend, elle innove, elle éduque, elle soigne. Sa force n'a pas besoin d'être prouvée — elle s'exprime chaque jour, dans chaque village, dans chaque foyer, dans chaque cœur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVISEUR 3 -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-icon">✿</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- SECTION TIMELINE -->
+  <section class="timeline-section" id="milestones">
+    <div class="reveal">
+      <div class="section-label">Moments Clés</div>
+      <h2 class="section-title">Les <em>Grandes Dames</em> qui ont<br>Marqué le Togo</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">Années 1960-70</div>
+          <p class="timeline-text">Les légendaires <strong>Nana Benz</strong> règnent sur le commerce du pagne à Lomé. Leur richesse et leur influence sont telles qu'on dit qu'elles peuvent "faire tomber un gouvernement". Elles deviennent des icônes de l'émancipation économique féminine en Afrique de l'Ouest.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">1972</div>
+          <p class="timeline-text"><strong>Maman N'Danida</strong> devient une figure emblématique du marché de Lomé, symbole de la femme d'affaires togolaise indépendante et prospère.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">2000</div>
+          <p class="timeline-text">Création du Ministère de la Promotion de la Femme au Togo, marquant une volonté politique d'intégrer l'égalité des genres dans les politiques publiques.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">2013</div>
+          <p class="timeline-text">Adoption de la loi sur la parité, fixant un quota de 30% de femmes aux postes électifs et nominatifs — une avancée majeure pour la représentation politique des femmes togolaises.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">2020</div>
+          <p class="timeline-text">Le Togo enregistre une proportion record de femmes au Parlement (près de 19%), dépassant la moyenne africaine. Les femmes togolaises continuent de gagner du terrain dans la sphère politique.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div>
+          <div class="timeline-year">2024</div>
+          <p class="timeline-text">Lancement de programmes gouvernementaux renforcés pour l'autonomisation économique des femmes, incluant l'accès au financement et à la formation pour les femmes entrepreneures togolaises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-flower">✿</div>
+    <p class="footer-made">Créé avec amour et respect par</p>
+    <p class="footer-name">Aristide <span style="color:var(--rose-soft);">Ayité</span> GUEDEHOUSSOU</p>
+   
+    </p>
+    <p class="footer-made" style="font-style:italic;color:var(--rose-soft);">
+      "Le monde est meilleur parce que les femmes y sont."
+    </p>
+    <p class="footer-bottom">Journée Internationale de la Femme · Lomé, Togo · 8 Mars 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
